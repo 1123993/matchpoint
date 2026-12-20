@@ -1,0 +1,37 @@
+﻿name: matchpoint
+description: "Match Point Matrimony App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_web_plugins:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  firebase_core: ^4.15.0
+  firebase_auth: ^6.7.0
+  cloud_firestore: ^6.10.0
+  flutter_native_splash: ^2.4.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  assets:
+    - assets/images/splash_screen.jpg
+  uses-material-design: true
+flutter_native_splash:
+  color: "#ffffff"
+  image: assets/images/splash_screen.jpg
+  android_12:
+    image: assets/images/splash_screen.jpg
+    color: "#ffffff"
+
+

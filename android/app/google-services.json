@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176524902869",
+    "project_id": "match-point-922e3",
+    "storage_bucket": "match-point-922e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176524902869:android:cc45ba1d216d7202a43d5c",
+        "android_client_info": {
+          "package_name": "com.example.matchpoint"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBH6_e-G1PHSobAIXhf73MocBIxStgV2TA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
